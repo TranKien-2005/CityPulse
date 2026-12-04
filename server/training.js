@@ -1,0 +1,42 @@
+export const training = {
+  road: [
+    'ổ gà lớn giữa đường xe máy dễ té', 'mặt đường nứt vỡ lún sụt gây tai nạn',
+    'đường hư hỏng nhiều ổ voi ổ gà', 'mặt đường bong tróc và rỗ nhựa',
+    'hố sâu trên làn xe gần giao lộ', 'gạch vỉa hè vỡ lồi nguy hiểm',
+    'mặt nhựa bị lún tạo hố trên đường', 'nắp cống vỡ tạo lỗ lớn giữa đường',
+    'sụp mặt đường, xuất hiện vết nứt dài', 'đá dăm văng do mặt đường xuống cấp',
+    'o ga xuat hien o nga tu', 'ổ gà ngay đầu hẻm, người đi xe khó tránh',
+  ],
+  flood: [
+    'ngập nước sau mưa lớn xe chết máy', 'nước dâng ngập tới nửa bánh xe',
+    'cống thoát nước bị tắc làm ngập đường', 'triều cường gây ngập sâu khu dân cư',
+    'đường ngập nước tràn lên vỉa hè', 'nước mưa ứ đọng không thoát',
+    'điểm ngập cục bộ sau cơn mưa', 'nước tràn ngập lòng đường không thể qua',
+    'miệng cống tắc, nước dâng nhanh', 'ngap nuoc sau mua o nga tu',
+    'nước dâng đến đầu gối tại hẻm', 'ống thoát nước tràn ra phố',
+  ],
+  waste: [
+    'rác thải sinh hoạt chất đống bốc mùi', 'đổ trộm rác dưới chân cầu',
+    'thùng rác đầy tràn ra vỉa hè', 'đống phế thải xây dựng ở ven đường',
+    'rác tồn đọng chưa được thu gom', 'bao tải rác gây ô nhiễm môi trường',
+    'điểm tập kết rác tự phát có mùi hôi', 'túi rác vương vãi dọc hẻm',
+    'xà bần và đồ cũ vứt trên lề đường', 'rac thai boc mui nhieu ngay',
+    'ruồi bu quanh đống rác cạnh chợ', 'nhiều chai nhựa và rác nổi trên kênh',
+  ],
+  light: [
+    'đèn đường hỏng không sáng vào ban đêm', 'cột đèn chiếu sáng bị tắt',
+    'đèn công cộng chớp tắt liên tục', 'bóng đèn đường cháy hỏng',
+    'khu vực mất chiếu sáng đường phố', 'dãy đèn trên cầu không hoạt động',
+    'đèn trong hẻm không sáng nhiều ngày', 'đèn đường tắt làm đoạn phố tối',
+    'cột đèn bị gãy và bóng không sáng', 'den duong bi hong gan nga ba',
+    'đèn chiếu sáng công cộng nhấp nháy', 'hỏng hệ thống chiếu sáng vỉa hè',
+  ],
+  other: [
+    'cây xanh gãy cành sau gió mạnh', 'tiếng ồn từ công trình ban đêm',
+    'biển báo nghiêng và bị che khuất', 'chó thả rông trong khu phố',
+    'dây điện chùng ngang lối đi', 'biển quảng cáo rơi xuống lối đi bộ',
+    'ghế công viên bị gãy chân', 'cành cây chắn ngang vỉa hè',
+    'lấn chiếm lối đi bộ trước chợ', 'rào chắn công trình bị đổ',
+    'nắp hộp điện bật mở', 'vạch qua đường cho người đi bộ bị mờ',
+  ],
+};

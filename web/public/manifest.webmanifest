@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "CityPulse – Bản đồ sự cố đô thị",
+  "short_name": "CityPulse",
+  "description": "Gửi phản ánh và theo dõi sự cố đô thị ở TP. Hồ Chí Minh.",
+  "lang": "vi",
+  "start_url": "/#ban-do",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ececee",
+  "theme_color": "#ececee",
+  "icons": [
+    { "src": "/icons/citypulse-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/citypulse-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

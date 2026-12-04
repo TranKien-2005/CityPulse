@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.env
+.qa/
+*.tmp
+debug.log
+__pycache__/
